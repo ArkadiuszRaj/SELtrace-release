@@ -36,3 +36,19 @@ licence (https://creativecommons.org/licenses/by-sa/4.0/legalcode) with the
 KiCad libraries exception. The NOTICE.md of each such release, and the
 licence documents kept inside the library file, give its sources, authors,
 changes and full licence terms.
+
+--------------------------------------------------------------------------
+
+Third-party components
+
+The packages of the Software contain components of other authors under
+their own licences, named in the file "copyright" of each package. One of
+them, occt-import-js (Open CASCADE Technology compiled to WebAssembly), is
+licensed under the GNU Lesser General Public License, version 2.1. It is
+shipped as separate files (lib/seltrace-gui/occt/), is loaded at run time
+and is not linked into the Software. The restrictions of this licence do
+not apply to it: you may copy, modify and replace that component under the
+terms of the LGPL-2.1, and you may modify the Software for your own use and
+reverse engineer it as far as needed to debug such modifications of that
+component. Its licence texts are in that folder; its source code is at
+https://github.com/kovacsv/occt-import-js and https://dev.opencascade.org.
